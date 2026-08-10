@@ -2946,6 +2946,16 @@
 		)
 		(uuid "33b6b726-77e7-420e-ac90-04bafa825be3")
 	)
+	(label "3v3"
+		(at 143.51 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4420a1c0-50fe-400b-8593-50a36774bb4e")
+	)
 	(label "A"
 		(at 168.91 123.19 180)
 		(effects
@@ -2976,7 +2986,7 @@
 		)
 		(uuid "702130aa-311f-4730-98c2-473ecf616fd2")
 	)
-	(label "3v3"
+	(label "5V"
 		(at 73.66 48.26 0)
 		(effects
 			(font
@@ -3146,8 +3156,8 @@
 		)
 		(uuid "e106ba20-888a-49db-a336-13c3790c0f2e")
 	)
-	(label "3v3"
-		(at 143.51 123.19 0)
+	(label "5V"
+		(at 143.51 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
