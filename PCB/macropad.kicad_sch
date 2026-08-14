@@ -5,9 +5,10 @@
 	(uuid "493d8351-37aa-43da-93e8-d6f2bbe79601")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:DIN-4"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -15,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 5.334 5.08 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -24,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "DIN-4"
-				(at 0 -6.35 0)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -45,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.mouser.com/ds/2/18/40_c091_abd_e-75918.pdf"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -56,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "4-pin DIN connector"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -67,7 +68,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "circular DIN connector"
+			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -78,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "DIN*"
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -89,153 +90,66 @@
 					)
 				)
 			)
-			(symbol "DIN-4_0_1"
-				(polyline
-					(pts
-						(xy -3.556 -1.016) (xy -5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -3.048 -1.016)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 5.08) (xy -2.54 4.318) (xy -2.286 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.032 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -4.953) (xy -0.762 -4.191) (xy 0.762 -4.191) (xy 0.762 -4.953)
-					)
+			(symbol "Conn_01x04_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(arc
-					(start 5.08 0)
-					(mid 3.8673 -3.3444)
-					(end 0.762 -5.08)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(arc
-					(start -5.08 0)
-					(mid 0 5.0579)
-					(end 5.08 0)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(arc
-					(start -0.762 -5.08)
-					(mid -3.8597 -3.3379)
-					(end -5.08 0)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.508)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 2.54 5.08) (xy 2.54 4.318) (xy 2.286 3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 3.048 -1.016)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0) (xy 3.556 -1.016)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "DIN-4_1_1"
 				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name ""
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -251,9 +165,9 @@
 					)
 				)
 				(pin passive line
-					(at -2.54 7.62 270)
-					(length 2.54)
-					(name ""
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -269,9 +183,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 7.62 270)
-					(length 2.54)
-					(name ""
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -287,9 +201,9 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2458,6 +2372,16 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 132.08) (xy 204.47 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e34becc-9d7c-4314-a82a-8eb0f1bfdc88")
+	)
+	(wire
+		(pts
 			(xy 139.7 46.99) (xy 139.7 58.42)
 		)
 		(stroke
@@ -2475,6 +2399,16 @@
 			(type default)
 		)
 		(uuid "6758e62e-2672-476b-b13b-740f6fa137b5")
+	)
+	(wire
+		(pts
+			(xy 204.47 119.38) (xy 204.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a513d88-562b-45c5-9ad4-957041613fe8")
 	)
 	(wire
 		(pts
@@ -2545,6 +2479,16 @@
 			(type default)
 		)
 		(uuid "863fb7f5-09d7-4dcb-91e9-465701752308")
+	)
+	(wire
+		(pts
+			(xy 201.93 127) (xy 204.47 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93198f38-6641-4151-9d1d-4fcf7703af42")
 	)
 	(wire
 		(pts
@@ -2625,6 +2569,16 @@
 			(type default)
 		)
 		(uuid "ae6d312a-aa97-4dd7-bcc4-b9218f1f4b91")
+	)
+	(wire
+		(pts
+			(xy 201.93 124.46) (xy 204.47 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af7ded38-024a-42d0-a3cf-aa47b6d5e448")
 	)
 	(wire
 		(pts
@@ -2897,12 +2851,12 @@
 		(uuid "0fdf675c-693a-4432-a253-7d600f5ad9f1")
 	)
 	(label "3v3"
-		(at 207.01 116.84 90)
+		(at 201.93 124.46 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "162f804c-1a34-4b3b-8901-ec66434fe93e")
 	)
@@ -3027,12 +2981,12 @@
 		(uuid "8ab4cb29-024d-4a0c-a0a6-bb97e17b9518")
 	)
 	(label "SCL"
-		(at 212.09 116.84 90)
+		(at 201.93 127 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9fcc2bea-e3d2-469c-887d-0de915b3ed81")
 	)
@@ -3097,12 +3051,12 @@
 		(uuid "acc6f07b-29ec-4dcf-98b1-7083e30f8282")
 	)
 	(label "SDA"
-		(at 217.17 124.46 0)
+		(at 204.47 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "bfa083aa-157f-451d-81bd-1ce34f7bee23")
 	)
@@ -3925,7 +3879,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:DIN-4")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 209.55 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -3937,23 +3891,25 @@
 		(fields_autoplaced yes)
 		(uuid "4830a998-8f52-4c10-acb5-5d49a8fe74cd")
 		(property "Reference" "J1"
-			(at 209.55 132.08 0)
+			(at 212.09 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "DIN-4"
-			(at 209.55 134.62 0)
+			(at 212.09 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x04_P1.00mm_Horizontal"
@@ -3978,7 +3934,7 @@
 				)
 			)
 		)
-		(property "Description" "4-pin DIN connector"
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 209.55 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5808,7 +5764,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 201.93 124.46 270)
+		(at 204.47 119.38 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5819,7 +5775,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0fa27fa-3e36-433e-ab05-684f7f877804")
 		(property "Reference" "#PWR02"
-			(at 195.58 124.46 0)
+			(at 198.12 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5830,7 +5786,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 198.12 124.4599 90)
+			(at 200.66 119.3799 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5842,7 +5798,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 201.93 124.46 0)
+			(at 204.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +5809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.93 124.46 0)
+			(at 204.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5864,7 +5820,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 201.93 124.46 0)
+			(at 204.47 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
